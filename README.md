@@ -1,7 +1,7 @@
 ## NextJS API---> Proxy
 
 ### Proxy
-![]()
+![](https://imgur.com/4neGKfg.png)
 
 ```bash
 import { NextRequest } from "next/server";
