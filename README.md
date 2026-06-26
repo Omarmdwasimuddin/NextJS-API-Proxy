@@ -1,6 +1,6 @@
 ## NextJS API---> Proxy
 
-### Proxy
+### proxy.ts
 ![](https://imgur.com/4neGKfg.png)
 
 ```bash
